@@ -1,8 +1,6 @@
 name: Scrape and Deploy
 
 on:
-  schedule:
-    - cron: '0 4 * * *' # Run at 04:00 UTC every day
   workflow_dispatch: # Allow manual trigger
 
 jobs:
